@@ -1,6 +1,6 @@
 # S.O.L.I.D
 
-_SOLID_ é um acrônimo dos 5 princípios de design da programação orientada a objeto (POO). Estes princípios foram apresentados pelo [Robert C. Martin _(Uncle Bob)_](https://en.wikipedia.org/wiki/Robert_C._Martin) no ano de 2000 através do artigo [_Principles Of Ood_](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod).
+_SOLID_ é um acrônimo dos 5 princípios de _design_ da programação orientada a objeto (POO). Estes princípios foram apresentados pelo [Robert C. Martin _(Uncle Bob)_](https://en.wikipedia.org/wiki/Robert_C._Martin) no ano de 2000 através do artigo [_Principles Of Ood_](http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod). Estes princípios são:
 
 <html>
 <body>
@@ -18,4 +18,5 @@ Sigla | Princípio
 </body>
 </html>
 
+O uso destes princípios na projeto de _design_ de classes da POO ajuda a manter um código mais bem estruturado, diminuindo o acoplamento entre classes, com isso, ganhando na legibilidade, testabilidade e manutenibilidade do mesmo.
 
