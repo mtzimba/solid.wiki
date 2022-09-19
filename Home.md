@@ -8,11 +8,11 @@ _SOLID_ é um acrônimo dos 5 princípios de design da programação orientada a
 
 Sigla | Princípio
 --|--
-**S**RP | Responsabilidade única - _The Single Responsibility Principle_
-**O**CP | Aberto/Fechado - _The Open Closed Principle_ 
-**L**SP | Substituição de Liskov - _The Liskov Substitution Principle_ 
-**I**SP | Segregação de interface - _The Interface Segregation Principle_ 
-**D**IP | Inversão de dependência - _The Dependency Inversion Principle_
+**S**RP | _Single Responsibility Principle_ - Responsabilidade única
+**O**CP | _Open Closed Principle_ - Aberto/Fechado
+**L**SP | _Liskov Substitution Principle_ - Substituição de Liskov -  
+**I**SP | _Interface Segregation Principle_ - Segregação de interface
+**D**IP | _Dependency Inversion Principle_ - Inversão de dependência
 
 <!--EndFragment-->
 </body>
