@@ -41,4 +41,5 @@ Desta forma, toda vez que for data a manutenção em uma destas atribuições, f
 1. http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
 2. https://www.freecodecamp.org/portuguese/news/os-principios-solid-da-programacao-orientada-a-objetos-explicados-em-bom-portugues/
 3. https://www.digitalocean.com/community/conceptual_articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design-pt
-3. https://www.youtube.com/watch?v=rnWPWU7XKeg
+4. https://www.youtube.com/watch?v=rnWPWU7XKeg
+5. https://www.baeldung.com/solid-principles
