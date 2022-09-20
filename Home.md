@@ -10,7 +10,7 @@ Sigla | Princípio
 --|--
 **S**RP | _Single Responsibility Principle_ - Responsabilidade única
 **O**CP | _Open Closed Principle_ - Aberto/Fechado
-**L**SP | _Liskov Substitution Principle_ - Substituição de Liskov -  
+**L**SP | _Liskov Substitution Principle_ - Substituição de Liskov
 **I**SP | _Interface Segregation Principle_ - Segregação de interface
 **D**IP | _Dependency Inversion Principle_ - Inversão de dependência
 
@@ -27,3 +27,18 @@ Robert C. Martin define este princípio como: _Uma classe deveria ter uma e apen
 ![canivete_suico](https://user-images.githubusercontent.com/2261749/191259000-cf605f34-5f99-4e74-8f7e-95e571d4d62d.png)
 
 Desta forma, toda vez que for data a manutenção em uma destas atribuições, faz com que aumente a chance impacto em outros pontos. Classe que são construídas neste formato devem ser quebradas em classes mais especialista para cada atribuição especifica. Isso facilita a manutenção no código, pois a alteração é num ponto especifico, criação de testes e diminuição da concorrência nas alterações num mesmo ponto.
+
+## **O**CP - _Open Closed Principle_ - Aberto/Fechado
+
+## **L**SP - _Liskov Substitution Principle_ - Substituição de Liskov
+
+## **I**SP - _Interface Segregation Principle_ - Segregação de interface
+
+## **D**IP - _Dependency Inversion Principle_ - Inversão de dependência
+
+## Referências 
+
+1. http://butunclebob.com/ArticleS.UncleBob.PrinciplesOfOod
+2. https://www.freecodecamp.org/portuguese/news/os-principios-solid-da-programacao-orientada-a-objetos-explicados-em-bom-portugues/
+3. https://www.digitalocean.com/community/conceptual_articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design-pt
+3. https://www.youtube.com/watch?v=rnWPWU7XKeg
